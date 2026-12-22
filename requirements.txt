@@ -15,5 +15,5 @@ python-dotenv
 cutlet
 fugashi[unidic-lite]
 coqui-tts==0.26.2
-transformers==4.51.3
+transformers==5.25.0
 spacy==3.7.4
